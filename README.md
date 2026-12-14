@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B14,35:172554,70:4C1D95,100:B8860B&text=RAFAEL%20BORGES%20OLIVEIRA&fontColor=FFFFFF&fontSize=34&fontAlignY=40&desc=DESENVOLVEDOR%20DE%20SOFTWARE&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B14,35:172554,70:4C1D95,100:B8860B&text=RAFAEL%20BORGES%20OLIVEIRA&fontColor=FFFFFF&fontSize=34&fontAlignY=40&desc=DESENVOLVEDOR%20FULL%20STACK%20J%C3%9ANIOR&descAlignY=60&descSize=17" width="100%" />
 
 ### Desenvolvedor Front-end | JavaScript | React | Node.js
 
