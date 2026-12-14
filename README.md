@@ -218,7 +218,7 @@ Aplicação em desenvolvimento para auxiliar no controle e na organização de f
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,45:172554,75:4C1D95,100:B8860B&height=120&section=footer" width="100%" />
 
-### 🛡️ UMA EQUIPE. UM PROPÓSITO. UMA GRANDE JORNADA.
+### 🛡️.“Somos aquilo que fazemos repetidamente. A excelência, portanto, não é um ato, mas um hábito.”
 
 <sub>Obrigado por visitar meu perfil!</sub>
 
