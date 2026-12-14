@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B14,35:172554,70:4C1D95,100:B8860B&text=RAFAEL%20BORGES%20OLIVEIRA&fontColor=FFFFFF&fontSize=34&fontAlignY=40&desc=DESENVOLVEDOR%20FULL%20STACK%20J%C3%9ANIOR&descAlignY=60&descSize=17" width="100%" />
 
-### Desenvolvedor Front-end | JavaScript | React | Node.js
+### Desenvolvedor Full Stack Júnior | JavaScript | React | Node.js
 
 Construindo soluções digitais com criatividade, tecnologia e propósito.
 
@@ -16,7 +16,9 @@ Construindo soluções digitais com criatividade, tecnologia e propósito.
 
 ## 🛡️ Central de operações
 
+<div align="center">
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Raffaeel&bg_color=080B14&color=F5C542&line=8B5CF6&point=60A5FA&area=true&area_color=4C1D95&hide_border=true&custom_title=HISTÓRICO%20DE%20CONTRIBUIÇÕES" width="100%" />
 
 <br/>
 
@@ -55,11 +57,11 @@ Construindo soluções digitais com criatividade, tecnologia e propósito.
 ## 🧠 Sobre mim
 
 - 🎓 Formado em **Análise e Desenvolvimento de Sistemas**.
-- 💻 Desenvolvedor com foco em aplicações web modernas e responsivas.
-- 🚀 Desenvolvimento de projetos para clientes reais.
+- 💻 Desenvolvedor com foco na construção de aplicações web modernas e responsivas.
+- 🚀 Experiência no desenvolvimento de projetos para clientes reais.
 - 🔧 Trabalhando com React, JavaScript, Node.js, Express e APIs REST.
 - 🗄️ Aprofundando conhecimentos em PostgreSQL.
-- 🎯 Objetivo profissional: evoluir como desenvolvedor e construir aplicações completas.
+- 🎯 Buscando evolução contínua no desenvolvimento Full Stack.
 
 ---
 
@@ -72,6 +74,16 @@ Construindo soluções digitais com criatividade, tecnologia e propósito.
 Projeto em desenvolvimento para organizar colaboradores, holerites, contratos e processos de assinatura.
 
 **Tecnologias:** React, Vite, Node.js, Express e PostgreSQL.
+
+<div align="center">
+
+<img src="./docs/images/dashboard.png" width="90%" alt="Painel principal do DocAgile" />
+
+<br/><br/>
+
+<img src="./docs/images/login.png" width="75%" alt="Tela de login do DocAgile" />
+
+</div>
 
 <a href="https://github.com/Raffaeel/DocAgile"><img src="https://img.shields.io/badge/VER_REPOSITÓRIO-4C1D95?style=for-the-badge&logo=github&logoColor=white" /></a>
 
@@ -187,13 +199,14 @@ Aplicação em desenvolvimento para auxiliar no controle e na organização de f
 
 ---
 
-## 🎯 Objetivos
+## 🎯 Objetivos profissionais
 
 - Evoluir em React e Node.js.
 - Desenvolver aplicações completas com PostgreSQL.
 - Aprimorar a construção de APIs REST.
 - Melhorar a arquitetura e a organização dos projetos.
 - Criar soluções digitais escaláveis e de qualidade.
+- Crescer profissionalmente com constância, disciplina e dedicação.
 
 ---
 
@@ -216,7 +229,7 @@ Aplicação em desenvolvimento para auxiliar no controle e na organização de f
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,45:172554,75:4C1D95,100:B8860B&height=120&section=footer" width="100%" />
 
-### 🛡️.“Somos aquilo que fazemos repetidamente. A excelência, portanto, não é um ato, mas um hábito.”
+### 🛡️ A excelência não nasce de um único grande feito, mas da constância de quem escolhe evoluir todos os dias.
 
 <sub>Obrigado por visitar meu perfil!</sub>
 
