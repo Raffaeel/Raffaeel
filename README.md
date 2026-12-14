@@ -18,7 +18,11 @@ Construindo soluções digitais com criatividade, tecnologia e propósito.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Raffaeel&bg_color=080B14&color=F5C542&line=8B5CF6&point=60A5FA&area=true&area_color=4C1D95&hide_border=true&custom_title=HISTÓRICO%20DE%20CONTRIBUIÇÕES" width="100%" />
+<img src="./docs/images/pantera-negra.png"
+     width="85%"
+     alt="Pantera Negra — Central de Operações" />
+
+</div>
 
 <br/>
 
