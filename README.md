@@ -16,13 +16,7 @@ Construindo soluções digitais com criatividade, tecnologia e propósito.
 
 ## 🛡️ Central de operações
 
-<div align="center">
 
-<img src="./docs/images/pantera-negra.png"
-     width="85%"
-     alt="Pantera Negra — Central de Operações" />
-
-</div>
 
 <br/>
 
